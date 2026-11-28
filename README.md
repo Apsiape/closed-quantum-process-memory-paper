@@ -80,10 +80,11 @@ rerun, and write new logs outside this distribution's checksummed files.
 
 Use [CITATION.cff](CITATION.cff) for the manuscript citation. The concept DOI
 [10.5281/zenodo.22779672](https://doi.org/10.5281/zenodo.22779672) resolves to the
-latest archived version. Version 1.1.0 is
+latest archived version. Version 1.1.1 is
+[doi:10.5281/zenodo.24638299](https://doi.org/10.5281/zenodo.24638299); version 1.1.0 is
 [doi:10.5281/zenodo.22788806](https://doi.org/10.5281/zenodo.22788806); version
 1.0.0 is [doi:10.5281/zenodo.22779673](https://doi.org/10.5281/zenodo.22779673). The
-version DOI of 1.1.1 is recorded in CITATION.cff once assigned. The
+The
 [GitHub releases](https://github.com/Apsiape/closed-quantum-process-memory-paper/releases)
 also provide each PDF directly. Release archives are immutable; subsequent
 citation-only updates on main do not change a deposited version. No affiliation
@@ -106,7 +107,8 @@ are ignored; modified sources require a regenerated manifest and renewed checks.
 
 ## Revision history
 
-- **1.1.1 (2026-11-28).** Section 8 adds the comparison with S. Mausberg,
+- **1.1.1 (2026-11-28),
+  [doi:10.5281/zenodo.24638299](https://doi.org/10.5281/zenodo.24638299).** Section 8 adds the comparison with S. Mausberg,
   *Memory return in quantum machines* (Zenodo, October 2026,
   [doi:10.5281/zenodo.23143705](https://doi.org/10.5281/zenodo.23143705)), which
   appeared after version 1.1.0 and cites its counted streaming construction for
