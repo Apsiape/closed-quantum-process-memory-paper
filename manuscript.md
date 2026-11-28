@@ -6,30 +6,24 @@ seth.douglas@gmail.com
 
 ## Abstract
 
-We study finite closed devices that serve repeated uses of a fixed quantum
-channel while returning each output immediately and tolerating arbitrary adaptive
-inputs. One bath, one initial state and one unitary are fixed before the user;
-no reset, discard, fresh ancilla or uncounted controller is available. This
-differs from the fixed-memory exact single-use marginal repeatability of Rybar
-and Ziman: we allow horizon-dependent hardware and require vanishing complete
-error against adaptive users. Active dimension and actual initial
-entropy form distinct resources. Writing r for the limiting bath dimension per
-use, log R_T/T, and s for the limiting initial entropy per use, S(omega_T)/T,
-we characterize the rate region as s>=0, r+s>=h and r-s>=kappa, where h is
-maximum entropy exchange and kappa is a smoothed independent-reference
-extension cost, an ordered limit that is not asserted to be computable, whose
-exact form at each fixed full-rank input is an affine transform of the
-zero-leakage quantum privacy funnel; the minimum dimension rate is
-(h+kappa)/2. The
-proof combines entropy budgets, a uniform collision-gain formulation, active
-support repair, and a closed adaptive implementation of encoder-only fully
-quantum Slepian--Wolf recycling. The implementation counts the entire bath,
-including its seed, clock, workspace and permanently parked residues, and
-achieves actual initial entropy rates. The entropy-exchange functional, the
-privacy funnel, the minimax step and the Slepian--Wolf split are established
-ingredients; what is added here is the closed contract, a support repair that
-preserves the positive initial spectrum with a bath-independent gain penalty,
-and the counted adaptive implementation.
+We characterize the bath resources needed to supply repeated uses of a fixed
+finite-dimensional quantum channel in a closed device. For each horizon T,
+one bath, one initial state and one repeated unitary are fixed before the user.
+Each output is returned before the next input arrives; no reset, discard,
+fresh ancilla or uncounted controller is available. Approximation error must
+vanish against arbitrary adaptive users with quantum memory and references.
+Writing r=lim log_2(R_T)/T for the bath dimension rate and
+s=lim S(omega_T)/T for the actual initial entropy rate, we prove that the
+achievable region is exactly s>=0, r+s>=h and r-s>=kappa. Here h is maximum
+entropy exchange and kappa is a smoothed independent-reference extension cost,
+with the zero-error limit taken before the supremum over full-rank inputs.
+Its exact fixed-input form is an affine transform of the zero-leakage quantum
+privacy funnel. The minimum dimension rate is (h+kappa)/2. The proof combines
+entropy converses, a bath-dimension-independent support repair, and a closed
+adaptive implementation of encoder-only fully quantum Slepian--Wolf recycling.
+All seeds, clocks, workspace and retained residues are counted. Worked
+examples include dephasing, pure replacement and a qubit channel with
+0<kappa<h. No computability of kappa or efficient circuit synthesis is claimed.
 
 ## 1. Introduction and model
 
@@ -917,6 +911,34 @@ exact marginal repeatability. Finite n-repeatability and the n-cell
 permutation construction are also in Rybar--Ziman; horizon dependence alone
 is not a new distinction. Theorem 2.1 is not asserted to resolve
 Rybar--Ziman's question or an unspecified asymptotic adaptive version.
+
+[Mausberg's Memory return in quantum machines](https://doi.org/10.5281/zenodo.23143705)
+appeared after version 1.1.0 of this paper and cites, as a prior mechanism,
+the counted streaming realization of the dephasing corner (Proposition 7.2
+and the paragraph after it). Its closed machines apply one fixed unitary to
+each prescribed input and must return the reduced state of the memory to its
+initial state after every use, exactly or within trace distance delta;
+clocks, seeds and workspace are counted, as here. Its fair-bit randomizer is
+the shared-seed device of Proposition 8.1 after a Hadamard change of basis:
+exact marginals and exact return, with perfectly correlated outputs. Exact
+return rules out purifying maximally mixed qubits, for every initial memory
+state [Mausberg, Corollary 2]. At return tolerance 0<delta<=1/4 the least
+memory that purifies n such qubits exactly is n/delta+O(n) qubits
+[Mausberg, Theorem 4 and Proposition 5], while exact independent
+randomization of n pure qubits needs ceil(n/2) memory qubits and allows exact
+return [Mausberg, Theorem 3]. The paper also prices the reservoir of the
+coherent quantum homogenizer. Definition 1.1 imposes no return condition and
+serves every adaptive user of the channel, whereas those requirements concern
+prescribed inputs. With return dropped, his numbers agree with ours: his
+output-only rates for joint service by closed devices with mixed
+initialization, 1/2 memory qubit per input for randomization and 1 for
+purification [Mausberg, Table III], are the minimum dimension rates
+(h+kappa)/2 of Theorem 2.1 for dephasing (Proposition 7.2) and for qubit
+pure replacement (Proposition 7.3). For purification his entropy balance
+[Mausberg, Theorem 1] bounds the purity removed from the inputs by the purity
+log D-S(rho_0) of the memory, the counterpart of the face r-s>=kappa=1 here;
+the factor 1/delta in his purification cost is the price of return, which
+this paper does not charge.
 
 The resource distinctions can be stated precisely from the core theorem:
 

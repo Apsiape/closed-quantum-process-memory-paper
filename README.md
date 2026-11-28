@@ -83,6 +83,7 @@ Use [CITATION.cff](CITATION.cff) for the manuscript citation. The concept DOI
 latest archived version. Version 1.1.0 is
 [doi:10.5281/zenodo.22788806](https://doi.org/10.5281/zenodo.22788806); version
 1.0.0 is [doi:10.5281/zenodo.22779673](https://doi.org/10.5281/zenodo.22779673). The
+version DOI of 1.1.1 is recorded in CITATION.cff once assigned. The
 [GitHub releases](https://github.com/Apsiape/closed-quantum-process-memory-paper/releases)
 also provide each PDF directly. Release archives are immutable; subsequent
 citation-only updates on main do not change a deposited version. No affiliation
@@ -105,6 +106,16 @@ are ignored; modified sources require a regenerated manifest and renewed checks.
 
 ## Revision history
 
+- **1.1.1 (2026-11-28).** Section 8 adds the comparison with S. Mausberg,
+  *Memory return in quantum machines* (Zenodo, October 2026,
+  [doi:10.5281/zenodo.23143705](https://doi.org/10.5281/zenodo.23143705)), which
+  appeared after version 1.1.0 and cites its counted streaming construction for
+  dephasing (Proposition 7.2). That paper requires the memory to return to its
+  initial state after every use and serves prescribed inputs; this paper imposes
+  no return and serves adaptive users. Without return, its output-only rates for
+  randomization and purification equal the minimum dimension rates of
+  Propositions 7.2 and 7.3. One bibliography entry is added. No theorem,
+  proof or number changes.
 - **1.1.0 (2026-09-16),
   [doi:10.5281/zenodo.22788806](https://doi.org/10.5281/zenodo.22788806).**
   Proposition 7.5: the lower witness is now the exact

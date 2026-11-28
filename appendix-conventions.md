@@ -70,7 +70,7 @@ witnesses.
 ## B.4. Reproducible diagnostics and their limits
 
 The scripts named below accompany this paper in ancillary/; run the Python
-commands from that directory. In the repository they are in verification/python/.
+commands from that directory.
 For Lean, use the wrapper command in ancillary/COVERAGE.md with an already
 installed compatible package cache; the table names its target files, not
 standalone commands with configured imports. They print their results; all are bounded
@@ -268,6 +268,11 @@ coverage matrix and pinned dependency record give exact reproduction details.
     [doi:10.5281/zenodo.22785669](https://doi.org/10.5281/zenodo.22785669) (2026).
     Companion note on scheduled rather than immediate delivery; cited in
     section 9 for scope only.
+36. S. Mausberg, *Memory return in quantum machines*,
+    [doi:10.5281/zenodo.23143705](https://doi.org/10.5281/zenodo.23143705) (2026),
+    Theorems 1, 3 and 4, Corollary 2, Proposition 5 and Table III. Preprint of
+    October 2026; closed machines whose memory must return after every use, on
+    prescribed inputs. Contract comparison only, in section 8.
 
 The bibliography is a bounded ingredient and contract comparison, not an
 exhaustive literature survey. Imported primary theorems are cited at their
